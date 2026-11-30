@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "prompt-plus-plus-chrome-extension",
+  "name": "prompt++",
   "version": "0.1.0",
-  "description": "Interprets and replaces text using prompt++",
+  "description": "Create and customize reusable prompt++ templates, compose them into powerful prompts, and share them easily with others.",
   "permissions": [
     "contextMenus",
     "scripting",

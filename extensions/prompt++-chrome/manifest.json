@@ -2,14 +2,13 @@
   "manifest_version": 3,
   "name": "prompt++",
   "version": "0.1.0",
-  "description": "Create and customize reusable prompt++ templates, compose them into powerful prompts, and share them easily with others.",
+  "description": "Create, customize, and compose reusable prompt++ templates into complete prompts, then share them with others.",
   "permissions": [
     "contextMenus",
     "scripting",
     "activeTab"
   ],
   "optional_host_permissions": [
-    "http://*/*",
     "https://*/*"
   ],
   "icons": {

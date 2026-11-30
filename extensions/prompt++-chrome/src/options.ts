@@ -76,8 +76,8 @@ promptpp_settings_addUrl.addEventListener("click", async () => {
     promptpp_settings_urlStatus.textContent = "Invalid URL";
     return;
   }
-  if (parsedUrl.protocol !== "http:" && parsedUrl.protocol !== "https:") {
-    promptpp_settings_urlStatus.textContent = "Only HTTP and HTTPS URLs are supported";
+  if (parsedUrl.protocol !== "https:") {
+    promptpp_settings_urlStatus.textContent = "Only HTTPS URLs are supported";
     return;
   }
   const originPattern = `${parsedUrl.protocol}//${parsedUrl.host}/*`;

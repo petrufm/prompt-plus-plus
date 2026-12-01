@@ -1,0 +1,15 @@
+Third-party software notices for prompt++ Chrome extension
+
+This extension includes code from the following third-party packages:
+
+- idb 8.0.3
+  License: ISC
+  Project: https://github.com/jakearchibald/idb
+  License text: https://github.com/jakearchibald/idb/blob/main/LICENSE
+
+- antlr4ng 3.0.16
+  License: BSD 3-Clause
+  Project: https://github.com/mike-lischke/antlr4ng
+  License text: https://github.com/mike-lischke/antlr4ng/blob/main/LICENSE.txt
+
+The third-party packages remain subject to their respective licenses.
